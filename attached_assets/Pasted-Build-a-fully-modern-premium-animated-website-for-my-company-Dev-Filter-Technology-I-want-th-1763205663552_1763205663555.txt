@@ -1,0 +1,115 @@
+Build a fully modern, premium, animated website for my company “Dev Filter Technology”.
+
+I want the website to look ultra-modern, clean, and premium with beautiful animations. Use smooth scroll animations (GSAP or AOS), premium fonts, soft gradients, glass-morphism elements, and professional layouts. When the user scrolls, images should slide in, text should fade in, and sections should animate smoothly.
+
+-----------------------------------
+PAGES TO CREATE
+-----------------------------------
+
+1. HOME PAGE
+- Modern hero section with animated text
+- Floating product images
+- About Dev Filter Technology
+- Animated product showcase
+- Why Choose Us section
+- Industries We Serve
+- Testimonials section
+
+2. PRODUCTS PAGE
+- Animated product grid
+- Each product opens its own product-details page
+
+3. PRODUCT DETAILS PAGE
+For each product include:
+- Product image (placeholder)
+- Short introduction
+- Features
+- Technical details
+- Applications
+
+4. ABOUT US PAGE
+- Company overview
+- Mission & Vision
+- Timeline animation
+- Certifications / experience
+
+5. CONTACT PAGE
+- Modern contact form asking: Name, Phone Number, Description
+- On submit → send data to backend API
+
+-----------------------------------
+PRODUCT CATEGORIES (INSPIRED BY khushifilters.com, BUT DO NOT COPY EXACT TEXT)
+-----------------------------------
+Create professional content for these products:
+- Filter Bags
+- Filter Cages
+- Filter Cartridges
+- Dust Collector Filters
+- Pleated Bag Filters
+- Liquid Filters
+- Air Filters
+- HEPA Filters
+- Industrial Filtration Systems
+
+Each product must include:
+- Image
+- Description
+- Features
+- Applications
+
+-----------------------------------
+TECH + ANIMATIONS
+-----------------------------------
+Use:
+- HTML, CSS, JavaScript
+- GSAP or AOS for scroll animations
+- Fully responsive mobile + desktop layout
+- Modern premium UI components
+
+-----------------------------------
+REQUIRED PROJECT STRUCTURE
+-----------------------------------
+Create the project using the following structure:
+
+/public
+   index.html
+   products.html
+   about.html
+   contact.html
+   product-details.html
+   style.css
+   animations.js
+/server
+   server.js
+   email.js
+package.json
+
+-----------------------------------
+BACKEND REQUIREMENTS (NODE.JS)
+-----------------------------------
+Create a Node.js + Express backend.
+
+Create route:
+POST /contact
+
+Body:
+{
+  "name": "",
+  "phone": "",
+  "description": ""
+}
+
+When the form is submitted:
+- Use Nodemailer to send an email to:
+  devfiltertechnology@gmail.com
+- Email must contain name, phone, and description
+
+Return:
+{ "success": true, "message": "Message sent successfully" }
+
+Use Gmail SMTP with App Password system.
+
+-----------------------------------
+FINAL GOAL
+-----------------------------------
+Generate the full working website with all pages, animations, responsive design, product pages, and a fully functional backend contact form. The entire output should be clean, modern, premium, and production-ready.
